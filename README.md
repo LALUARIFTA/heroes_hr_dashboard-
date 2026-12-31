@@ -1,5 +1,7 @@
 # HEROES HR Dashboard
 
+Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA)
+
 A static HR dashboard template built with vanilla JavaScript, Tailwind CSS, and Vite. The public demo needs no login, backend, or API keys.
 
 [Open the live demo](https://laluarifta.github.io/heroes_hr_dashboard-/)
